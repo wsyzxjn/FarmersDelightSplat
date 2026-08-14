@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "fd-splat",
+  "version": "${version}",
+  "name": "Farmer's Delight Tomato Splat",
+  "description": "Server-side addon for Farmer's Delight: rotten tomatoes leave a temporary tomato-juice splat where they hit blocks. Pure vanilla client compatible via Polymer.",
+  "authors": [
+    "amatsuka"
+  ],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "io.ib67.fdsplat.TomatoSplatAddon"
+    ]
+  },
+  "mixins": [
+    "fdsplat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}",
+    "farmersdelight": "*",
+    "farmers-delight-polymer-patch": ">=3.6.7.0+26.2",
+    "polymer-core": "*",
+    "polymer-blocks": "*",
+    "polymer-virtual-entity": "*",
+    "polymer-resource-pack": "*",
+    "polymer-resource-pack-extras": "*"
+  },
+  "custom": {
+    "polymer:resource_pack_include": true
+  }
+}

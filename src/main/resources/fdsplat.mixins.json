@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "io.ib67.fdsplat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RottenTomatoEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
