@@ -1,7 +1,7 @@
 package io.ib67.fdsplat.resource;
 
 import eu.pb4.polymer.resourcepack.api.ResourcePackBuilder;
-import io.ib67.fdsplat.TomatoSplatAddon;
+import io.ib67.fdsplat.FarmersDelightSplat;
 
 /** 番茄污渍运行时模型命名与资源包生成的唯一来源。 */
 public final class TomatoSplatModels {
@@ -47,7 +47,7 @@ public final class TomatoSplatModels {
     }
 
     private static String resourcePath(String type, String name) {
-        return "assets/" + TomatoSplatAddon.ASSET_NAMESPACE + "/" + type + "/item/" + name + ".json";
+        return "assets/" + FarmersDelightSplat.ASSET_NAMESPACE + "/" + type + "/item/" + name + ".json";
     }
 
     static String clippedModelJson(String texture, int fromX, int toX) {

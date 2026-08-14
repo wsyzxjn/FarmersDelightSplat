@@ -23,7 +23,7 @@ public final class TomatoSplatHandler {
     public static void spawn(ServerLevel level, BlockHitResult hit) {
         Optional<AABB> hitSurface = TomatoSplatSurfaceResolver.findHitSurface(level, hit);
         if (hitSurface.isEmpty()) {
-            LOGGER.debug("[fd-splat] skipped splat without matching collision surface at {}", hit.getLocation());
+            LOGGER.debug("[FarmersDelightSplat] skipped splat without matching collision surface at {}", hit.getLocation());
             return;
         }
 
@@ -55,7 +55,7 @@ public final class TomatoSplatHandler {
         TomatoSplatHolder holder = new TomatoSplatHolder(
                 hit.getDirection(), placement.scale(), spinDegrees);
         ChunkAttachment.ofTicking(holder, level, position);
-        LOGGER.debug("[fd-splat] created splat at ({}, {}, {}) face={} scale={} spin={}",
+        LOGGER.debug("[FarmersDelightSplat] created splat at ({}, {}, {}) face={} scale={} spin={}",
                 String.format("%.3f", position.x), String.format("%.3f", position.y),
                 String.format("%.3f", position.z), hit.getDirection(),
                 String.format("%.3f", placement.scale()), String.format("%.1f", spinDegrees));
@@ -74,7 +74,7 @@ public final class TomatoSplatHandler {
         ));
         ChunkAttachment.ofTicking(holder, level, plan.seam());
 
-        LOGGER.debug("[fd-splat] created folded splat at ({}, {}, {}) faces={}->{} ratio={}:{} scale={}",
+        LOGGER.debug("[FarmersDelightSplat] created folded splat at ({}, {}, {}) faces={}->{} ratio={}:{} scale={}",
                 String.format("%.3f", plan.seam().x), String.format("%.3f", plan.seam().y),
                 String.format("%.3f", plan.seam().z), plan.mainFace(), plan.foldedFace(),
                 plan.cut(), 16 - plan.cut(), String.format("%.3f", plan.scale()));

@@ -44,7 +44,7 @@ jobs:
             exit 1
           fi
 
-          artifact_name="fd-splat-$version"
+          artifact_name="FarmersDelightSplat-$version"
           artifact_path="build/libs/$artifact_name.jar"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           echo "artifact-name=$artifact_name" >> "$GITHUB_OUTPUT"
@@ -104,8 +104,8 @@ jobs:
         shell: bash
         run: |
           gh release create "$RELEASE_TAG" \
-            "dist/${{ needs.build.outputs.artifact-name }}.jar#fd-splat ${{ needs.build.outputs.version }}" \
+            "dist/${{ needs.build.outputs.artifact-name }}.jar#Farmer's Delight Splat ${{ needs.build.outputs.version }}" \
             --repo "$GH_REPO" \
             --target "$GITHUB_SHA" \
-            --title "fd-splat ${{ needs.build.outputs.version }}" \
+            --title "Farmer's Delight Splat ${{ needs.build.outputs.version }}" \
             --generate-notes

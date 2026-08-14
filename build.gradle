@@ -29,7 +29,7 @@ dependencies {
     implementation "eu.pb4:polymer-resource-pack:${project.polymer_version}"
 
     // Farmer's Delight 及其 Polymer 补丁运行时会使用这两个模块,但上游元数据未完整传递它们。
-    // fd-splat 源码不直接引用,因此只补到 dev runtime,不扩大编译依赖面。
+    // 本 addon 源码不直接引用,因此只补到 dev runtime,不扩大编译依赖面。
     runtimeOnly "eu.pb4:polymer-blocks:${project.polymer_version}"
     runtimeOnly "eu.pb4:polymer-resource-pack-extras:${project.polymer_version}"
 

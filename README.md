@@ -1,6 +1,6 @@
-# fd-splat
+# FarmersDelightSplat
 
-Farmer's Delight 纯服务端增强：腐烂番茄命中方块时留下临时番茄汁印记。原版客户端通过 Polymer 资源包渲染。
+Farmer's Delight 纯服务端增强。自定义内容经 Polymer 伪装，原版客户端即可游玩。
 
 | 组件 | 版本 |
 | --- | --- |
@@ -15,12 +15,12 @@ Farmer's Delight 纯服务端增强：腐烂番茄命中方块时留下临时番
 
 推到 `main` 且 `mod_version` 是新版本时，CI 会发布 GitHub Release：
 
-`https://github.com/TsukaStore/fd-splat/releases/download/vX.Y.Z/fd-splat-X.Y.Z.jar`
+`https://github.com/wsyzxjn/FarmersDelightSplat/releases/download/vX.Y.Z/FarmersDelightSplat-X.Y.Z.jar`
 
 SFCraft 用 packwiz 按这个 URL 钉死版本。换版本后在 sfcraft 里执行：
 
 ```bash
 cd server-deploy/pack
-packwiz url add fd-splat \
-  https://github.com/TsukaStore/fd-splat/releases/download/vX.Y.Z/fd-splat-X.Y.Z.jar
+packwiz url add FarmersDelightSplat \
+  https://github.com/wsyzxjn/FarmersDelightSplat/releases/download/vX.Y.Z/FarmersDelightSplat-X.Y.Z.jar
 ```

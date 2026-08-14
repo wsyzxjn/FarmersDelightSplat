@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "fd-splat",
+  "id": "farmersdelightsplat",
   "version": "${version}",
-  "name": "Farmer's Delight Tomato Splat",
-  "description": "Server-side addon for Farmer's Delight: rotten tomatoes leave a temporary tomato-juice splat where they hit blocks. Pure vanilla client compatible via Polymer.",
+  "name": "Farmer's Delight Splat",
+  "description": "Server-side addon for Farmer's Delight. Pure vanilla client compatible via Polymer.",
   "authors": [
     "amatsuka"
   ],
@@ -11,7 +11,7 @@
   "environment": "server",
   "entrypoints": {
     "main": [
-      "io.ib67.fdsplat.TomatoSplatAddon"
+      "io.ib67.fdsplat.FarmersDelightSplat"
     ]
   },
   "mixins": [

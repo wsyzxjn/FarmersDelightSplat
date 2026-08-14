@@ -2,7 +2,7 @@ package io.ib67.fdsplat.tomato;
 
 import eu.pb4.polymer.virtualentity.api.ElementHolder;
 import eu.pb4.polymer.virtualentity.api.elements.ItemDisplayElement;
-import io.ib67.fdsplat.TomatoSplatAddon;
+import io.ib67.fdsplat.FarmersDelightSplat;
 import io.ib67.fdsplat.resource.TomatoSplatModels;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
@@ -77,7 +77,7 @@ public class TomatoSplatHolder extends ElementHolder {
         for (DisplayPart part : displays) {
             ItemStack stack = new ItemStack(Items.PAPER);
             stack.set(DataComponents.ITEM_MODEL,
-                    Identifier.fromNamespaceAndPath(TomatoSplatAddon.ASSET_NAMESPACE,
+                    Identifier.fromNamespaceAndPath(FarmersDelightSplat.ASSET_NAMESPACE,
                             TomatoSplatModels.modelPath(fadeModel, part.modelVariant())));
             part.display().setItem(stack);
         }
